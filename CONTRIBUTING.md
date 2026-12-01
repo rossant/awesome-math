@@ -14,6 +14,7 @@ A nomination should explain:
 - what it teaches or helps the reader do;
 - why it deserves a place in this list;
 - how it differs from similar entries;
+- what evidence supports its quality and usefulness beyond the author's examples;
 - who owns or maintains it;
 - whether it requires payment or registration;
 - any personal or financial connection between the proposer and the resource.
@@ -43,6 +44,33 @@ The subject structure is informed by the
 [Mathematics Subject Classification 2020](https://msc2020.org/), with broader
 groups chosen for easier browsing. Suggest the section that will help readers
 find the resource. Maintainers may choose another section during review.
+
+## Evidence of usefulness
+
+We prioritize resources with demonstrated usefulness beyond their authors' own
+examples. For software and interactive tools, this normally means documented
+use by the intended audience or substantive independent assessment. Examples
+include classroom use, research use, downstream integrations, and informed
+reviews describing actual experience with the resource. Link concrete evidence
+where available and distinguish author claims from independently supported facts.
+
+Large audiences, institutional adoption, minimum star counts, and a minimum age
+are not required. A small specialist community can provide strong evidence of
+usefulness. New or little-used resources may qualify when their exceptional
+mathematical, educational, or technical value is clearly demonstrated. Inclusion
+is not intended primarily to help projects acquire their first users.
+
+Expectations depend on the resource's scope. General-purpose solvers and computer
+algebra systems need stronger evidence of reliability and usefulness across
+their advertised coverage than a focused exposition that can be assessed
+directly. Resources overlapping established entries should demonstrate a
+meaningful advantage for readers, such as accessibility, language coverage, or
+an unusually effective teaching approach.
+
+Releases and active maintenance support continued stewardship. Tests check
+particular technical properties. Neither substitutes for evidence of usefulness;
+feature counts, stars, downloads, publicity, and directory listings alone are
+also insufficient.
 
 ## Resources we usually decline
 
@@ -101,10 +129,12 @@ recent news.
 ## Self-authored resources and AI assistance
 
 You may nominate your own work. State your relationship to it. Self-authored
-resources need strong evidence of quality, use, or independent recommendation.
+resources must meet the same evidence standard above; the author's own
+recommendation alone is insufficient.
 
 You may use AI tools while preparing a contribution. Check every claim, link,
 and description yourself. You remain responsible for the contribution.
+AI-assisted authorship is neither a reason for rejection nor evidence of quality.
 
 ## Entry format
 

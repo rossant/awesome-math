@@ -106,8 +106,16 @@ body:
   - type: textarea
     id: evidence
     attributes:
-      label: Quality and maintenance evidence
-      description: Give evidence such as institutional use, independent recommendations, adoption, publication history, or active maintenance.
+      label: Evidence of quality and usefulness
+      description: Link concrete evidence of classroom or research use, downstream integrations, or substantive independent assessment. Distinguish outside evidence from your own examples. If outside use is limited, explain what exceptional demonstrated value warrants inclusion; popularity is not required.
+    validations:
+      required: true
+
+  - type: textarea
+    id: maintenance
+    attributes:
+      label: Ownership and maintenance
+      description: Identify the author or maintainer and evidence of continued stewardship, such as releases, corrections, or publication history. Maintenance and tests do not by themselves establish adoption or educational usefulness.
     validations:
       required: true
 

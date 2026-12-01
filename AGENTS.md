@@ -12,8 +12,11 @@ an editorial assessment before substantial technical investigation.
    what is being nominated and which earlier questions have already been answered.
 
 2. Find comparable accepted and declined nominations, including recent decisions.
-   Read the actual maintainer comments. Explain the relevant similarities and
-   differences; do not select only precedents supporting a preferred outcome.
+   Search prior issues and PRs for similar resource types and decision reasons,
+   rather than relying only on the numbered examples below. Read the actual
+   maintainer decision comments and any follow-up that changed the outcome.
+   Explain the relevant similarities and differences; do not select only
+   precedents supporting a preferred outcome.
 
 3. Inspect representative resource content and assess its audience, mathematical
    depth, explanatory or technical usefulness, distinct value, durability,
@@ -51,7 +54,12 @@ Answering that question is not an implied promise of acceptance.
   rules or a substitute for current evidence.
 - Assess scope, mathematical quality, distinct value, durability, ownership,
   and access. Separate independently checked facts from author claims.
-- Strong evidence of quality, use, or independent recommendation can qualify.
+- Apply CONTRIBUTING.md's evidence-of-usefulness standard. Distinguish author
+  claims, directly inspected content, documented outside use, and substantive
+  independent assessment. For software, normally look for outside use or
+  independent assessment; if recommending acceptance without it, explain the
+  exceptional demonstrated value that warrants inclusion. A few successful
+  calculations or polished examples do not establish general solver reliability.
   Do not invent mandatory institutional adoption, popularity, minimum age,
   open licensing, or independent reproduction requirements for every resource.
 - Tests, CI, download counts, and publicity are evidence only of what they
@@ -73,8 +81,17 @@ Answering that question is not an implied promise of acceptance.
 Keep the detailed assessment for the maintainer separate from the proposed
 GitHub comment. Follow the short, direct style of earlier maintainer decisions.
 
-- Default to 2–3 sentences, roughly 25–60 words. Exceed this only when concrete
-  corrections or an acceptance entry require it.
+- Before drafting, revisit the closest prior maintainer decision comments for
+  similar resources rejected for the same reason. When the reasoning matches,
+  reuse their concise phrasing and tone with only necessary factual changes.
+  Link those precedents in the assessment for the maintainer; the proposed
+  GitHub comment usually does not need to cite them. If no close precedent is
+  found, say so in the assessment and use the examples below as a fallback.
+  Current policy and the nomination's evidence determine the decision; past
+  wording must not substitute for assessment or carry over unsupported claims.
+- For a routine decline, default to two sentences, roughly 25–40 words: thank
+  the contributor, then give the decisive reason and closure action together.
+  Exceed this only when concrete corrections or an acceptance entry require it.
 - Briefly thank the contributor, give the decisive reason, and state the action.
   Usually one reason is enough. Avoid lengthy praise, review narratives,
   multiple caveats, defensive explanations, and restating the nomination.
@@ -83,6 +100,8 @@ GitHub comment. Follow the short, direct style of earlier maintainer decisions.
   mathematically wrong, or permanently excluded without supporting evidence.
 - Mention reconsideration only when useful, in one short sentence; ask for
   substantial new evidence in the same issue, not a new nomination.
+  Do not routinely append a reconsideration invitation or instructions for
+  improving the project to a straightforward decline.
 - For a follow-up, ask one focused question or a short set of related questions
   that could resolve the decision. Do not append a rejection speech.
 - For acceptance, name the section and provide the exact proposed entry; invite
@@ -93,7 +112,24 @@ GitHub comment. Follow the short, direct style of earlier maintainer decisions.
 - Drafting or reviewing does not authorize posting comments or changing issue
   states. Make those changes only when the user explicitly requests them.
 
-Examples to adapt to the evidence, not copy indiscriminately:
+When the decisive reason matches an example below, reuse its concise wording
+with the resource name and only necessary factual changes. These are writing
+templates, not additional selection rules: complete the editorial assessment
+first, and do not infer a lack of quality merely from limited adoption.
+
+Insufficient evidence of educational use or independent assessment:
+
+> Thanks for the nomination. [Resource] does not yet show enough evidence of
+> educational use or independent assessment to meet our selection standard,
+> so I'm closing this for now.
+
+Insufficient distinct mathematical value and evidence of curation quality:
+
+> Thanks for the nomination. The catalog does not yet demonstrate enough
+> distinct mathematical value and evidence of curation quality to meet our
+> selection standard, so I'm closing this for now.
+
+Other examples to adapt to the evidence:
 
 > Thanks for the nomination. This resource does not yet meet our selection
 > standard for depth and evidence of quality or use, so I'm closing this for now.
