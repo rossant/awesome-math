@@ -138,6 +138,7 @@ Read the [contribution guidelines](CONTRIBUTING.md) before suggesting a resource
 * [nLab](https://ncatlab.org/nlab/show/HomePage) - Collaborative research-level notes and expositions in category theory, homotopy theory, mathematical physics, and related areas.
 * [Wolfram Mathworld](https://mathworld.wolfram.com/) - Reference articles on mathematical definitions, formulas, identities, and related concepts.
 * [The On-Line Encyclopedia of Integer Sequences](https://oeis.org) - Great compendium of many different integer sequences. Founded 1964 by N. J. A. Sloane.
+* [arxiv-preprints-research-mcp](https://github.com/theluckystrike/arxiv-preprints-research-mcp) - Zero-key MCP server for searching arXiv mathematics preprints, abstracts, and citation metadata.
 * [AIM Open Textbook Initiative](https://textbooks.aimath.org/) - Open mathematics textbooks organized by course and evaluated by the American Institute of Mathematics editorial board.
 * [AMS Open Math Notes](https://www.ams.org/open-math-notes) - Free course notes, textbooks, and research expositions hosted by the American Mathematical Society.
 * [OpenStax Mathematics](https://openstax.org/subjects/math) - Peer-reviewed, openly licensed textbooks for school and introductory college mathematics from Rice University.
