@@ -6,7 +6,7 @@ Describe the change and its purpose.
 
 ## Type of change
 
-- [ ] Add a resource with an accepted nomination
+- [ ] Add a resource accepted by a maintainer
 - [ ] Repair or update a link
 - [ ] Remove an unavailable or unsuitable resource
 - [ ] Improve a description or category
@@ -14,7 +14,8 @@ Describe the change and its purpose.
 
 ## Related issue
 
-Link the accepted resource nomination or maintenance issue when one exists.
+Link the accepted suggestion or related issue when one exists. If bringing in
+changes from a contributor’s fork, link the source and credit the contributor.
 
 ## Checks
 

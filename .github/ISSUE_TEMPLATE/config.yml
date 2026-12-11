@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Suggestions and corrections
+    url: https://github.com/rossant/awesome-math/discussions/categories/suggestions-and-corrections
+    about: Suggest a resource or report a correction in the pinned discussion. Issues and pull requests are reserved for collaborators.

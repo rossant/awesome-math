@@ -4,7 +4,7 @@ Awesome Math is a curated list of high-quality resources for learning, teaching,
 
 Most resources are free to access. Paid resources may be included when they are widely respected, unusually useful, and hard to replace. Access limits should be stated in the entry.
 
-Read the [contribution guidelines](CONTRIBUTING.md) before suggesting a resource.
+Suggest resources or report corrections in the [Suggestions and corrections discussion](https://github.com/rossant/awesome-math/discussions/categories/suggestions-and-corrections). Please read the [contribution guidelines](CONTRIBUTING.md) first.
 
 ## Contents
 

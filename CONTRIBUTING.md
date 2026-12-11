@@ -1,28 +1,31 @@
 # Contributing to Awesome Math
 
-Thank you for helping maintain this list. Read these rules before opening an
-issue or pull request.
+Thank you for helping maintain this list. Read these rules before suggesting a
+resource or correction. Issue and pull request creation is reserved for
+repository collaborators.
 
 ## Suggest a resource
 
-Open a resource nomination issue before adding a new resource to the README.
-Use the nomination form and answer every required question.
+Post suggestions as comments in the pinned **Suggestions and corrections**
+thread in [Discussions](https://github.com/rossant/awesome-math/discussions/categories/suggestions-and-corrections).
 
-A nomination should explain:
+For each suggestion, include:
 
-- who the resource is for;
-- what it teaches or helps the reader do;
-- why it deserves a place in this list;
-- how it differs from similar entries;
-- what evidence supports its quality and usefulness beyond the author's examples;
-- who owns or maintains it;
-- whether it requires payment or registration;
-- any personal or financial connection between the proposer and the resource.
+- the resource name and official URL;
+- who it helps and what it adds beyond the closest entries already listed;
+- concrete evidence of usefulness, such as documented educational or research
+  use or substantive independent assessment; if outside evidence is limited,
+  explain what exceptional value the resource demonstrates;
+- your relationship to the resource, including any financial interest.
 
-One nomination should cover one resource.
+Suggest one resource per comment. Read the selection criteria below before
+posting. We review suggestions occasionally and cannot promise a response or
+an individual assessment.
 
-If a nomination is accepted, a maintainer may invite a pull request. Link the
-accepted nomination in the pull request description.
+If a suggestion is accepted, a collaborator will make the change and credit
+the contributor. For a substantial contribution, a maintainer may ask you to
+prepare changes in your own fork and share a link in the discussion. You do not
+need collaborator access to suggest a resource or prepare changes in a fork.
 
 ## What belongs in this list
 
@@ -155,22 +158,23 @@ Each entry should:
 
 Do not add format emojis to new entries.
 
-## Maintenance pull requests
+## Corrections and maintenance
 
-You may open a pull request without a nomination issue for:
+Report broken links, outdated entries, spelling errors, description problems,
+and category suggestions in the same pinned discussion. Identify the entry,
+explain the proposed correction, and describe how you checked it. Group related
+corrections in one comment.
 
-- broken or redirected links;
-- removal of unavailable resources;
-- spelling and grammar fixes;
-- clearer descriptions;
-- category improvements;
-- repository policy or maintenance work.
+If you have prepared changes in your own fork, you may share a link. A
+collaborator will review accepted changes, bring them into the repository,
+and credit the contributor.
 
-Keep each pull request focused. Explain what changed and how you checked it.
+Collaborators should keep maintenance pull requests focused and explain what
+changed and how it was checked.
 
-Do not remove a resource based only on a timeout, `403` response, or other
-automated link-check result. Look for a current official page and confirm the
-resource status first.
+Do not recommend removing a resource based only on a timeout, `403` response,
+or other automated link-check result. Look for a current official page and
+confirm the resource status first.
 
 ## Local checks
 
@@ -190,6 +194,6 @@ fits another list better.
 Maintainers may edit descriptions, choose a different section, ask for more
 evidence, or close incomplete nominations.
 
-After a nomination is declined, add substantial new evidence to the existing
-issue instead of opening another nomination. Repeated nominations without
-substantial changes may be closed as duplicates.
+After a suggestion is declined, add substantial new evidence as a reply to the
+original discussion comment or in the existing nomination issue. Repeated
+suggestions without substantial changes may be treated as duplicates.
